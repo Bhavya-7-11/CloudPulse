@@ -205,7 +205,7 @@ CloudPulse/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Bhavya-7-11/CloudPulse.git
 cd CloudPulse
 ```
 
